@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 40px;
+    background-image: url("background.jpg");
+    background-size: cover;
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.profile {
+    width: 200px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+    background: rgba(0,0,0,0.7);
+}
+
+table, th, td {
+    border: 1px solid white;
+    padding: 10px;
+}
+
+ul, ol {
+    background: rgba(0,0,0,0.7);
+    padding: 20px;
+    border-radius: 5px;
+    margin-bottom: 30px;
+}
+
+.justbecause {
+    background: rgba(0,0,0,0.7);
+    padding: 40px;
+    border-radius: 5px;
+}
